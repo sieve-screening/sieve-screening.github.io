@@ -1,0 +1,14 @@
+{
+  "name": "Sieve room",
+  "short_name": "Sieve",
+  "description": "Screen papers for a systematic review with your team",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
